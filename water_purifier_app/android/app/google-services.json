@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026445591772",
+    "project_id": "water-purifier-app-64298",
+    "storage_bucket": "water-purifier-app-64298.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026445591772:android:5670eacb4a87016597a019",
+        "android_client_info": {
+          "package_name": "com.selva.water_purifier_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsTwxWunEOvhR8jhds4biH2gCH6AaLpuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
