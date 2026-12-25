@@ -20,6 +20,7 @@ build/
 .n8n/
 
 
+
 # IntelliJ related
 *.iml
 *.ipr
@@ -54,3 +55,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Razorpay keys
+env.json

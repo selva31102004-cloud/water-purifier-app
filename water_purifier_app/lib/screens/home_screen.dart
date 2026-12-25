@@ -40,14 +40,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Water Purifier Store'),
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.location_on),
-            onPressed: () => Navigator.push(
-              context,
-              MaterialPageRoute(builder: (_) => const LocationPickerScreen()),
-            ),
-          ),
+        actions: [          
           IconButton(
             icon: const Icon(Icons.person),
             onPressed: () => Navigator.push(
